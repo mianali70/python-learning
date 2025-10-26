@@ -1,0 +1,15 @@
+import pandas as pd
+population = pd.Series({"lahore":123412,
+                        'faisalabad':432123,
+                        'Karachi':6763124,
+                        'Islamabad':872341,
+                        'Multan':67688923})
+Surface = pd.Series({"lahore":4321,
+                        'faisalabad':123,
+                        'Karachi':541,
+                        'Islamabad':871,
+                        'Multan':145})
+States = pd.DataFrame({'population':population,
+                       'Surface':Surface})
+States['density'] = States['population']/States['Surface']
+print(States)
